@@ -1,5 +1,8 @@
 {
-  "name": "never-say-it-twice",
+  "name": "axiom",
   "version": "0.1.0",
-  "description": "My entry for the Never say it twice challenge."
+  "description": "Adaptive project memory: keeps decisions with who/when/why, scopes them to the right files and tasks, expires them, learns from failed commands, and blocks rules that keep being broken.",
+  "author": { "name": "aysegulcetinn" },
+  "license": "MIT",
+  "keywords": ["memory", "hooks", "rules", "claude-md", "project-memory"]
 }

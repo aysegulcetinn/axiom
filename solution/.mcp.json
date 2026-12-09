@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "axiom": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/lib/axiom_mcp.py"]
+    }
+  }
+}

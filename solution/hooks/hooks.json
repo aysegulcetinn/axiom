@@ -1,0 +1,12 @@
+{
+  "description": "Axiom adaptive project memory",
+  "hooks": {
+    "SessionStart": [{"hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/axiom_hook.py\"", "timeout": 15}]}],
+    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/axiom_hook.py\"", "timeout": 10}]}],
+    "PreToolUse": [{"matcher": "Read|Edit|Write|MultiEdit|NotebookEdit|Bash", "hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/axiom_hook.py\"", "timeout": 10}]}],
+    "PostToolUse": [{"matcher": "Bash|mcp__plugin_axiom_axiom__.*", "hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/axiom_hook.py\"", "timeout": 10}]}],
+    "PostToolUseFailure": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/axiom_hook.py\"", "timeout": 10}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/axiom_hook.py\"", "timeout": 10}]}],
+    "SessionEnd": [{"hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/axiom_hook.py\"", "timeout": 5}]}]
+  }
+}

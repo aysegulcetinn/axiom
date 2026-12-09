@@ -1,0 +1,1 @@
+{"name": "axiom-shape-probe", "version": "0.0.1", "description": "Test-only: records the SHAPE (keys, types, exit codes) of Bash hook payloads, never their content."}

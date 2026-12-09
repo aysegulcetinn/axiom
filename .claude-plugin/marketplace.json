@@ -1,11 +1,11 @@
 {
-  "name": "never-say-it-twice",
-  "owner": { "name": "Your name" },
+  "name": "axiom",
+  "owner": { "name": "aysegulcetinn" },
   "plugins": [
     {
-      "name": "never-say-it-twice",
+      "name": "axiom",
       "source": "./solution",
-      "description": "My entry for the Never say it twice challenge."
+      "description": "Adaptive project memory for Claude Code: remembers decisions with provenance, scopes and expires them, learns from failures, and enforces repeated rules."
     }
   ]
 }
